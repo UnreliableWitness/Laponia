@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kungsleden · Laponia</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg width="37" height="27" viewBox="0 0 40 28">
+          <path
+            d="M1 24 15 4l5 8 5-10 14 22H1m8-3 6-10 2 4-4 6zm10 0 6-12 8 12-8-7z"
+            fill="currentColor"
+            fill-rule="evenodd"
+          /></svg
+        >LAPONIA
+      </div>
+      <h1 id="place">Kungsleden</h1>
+      <small id="meta">SWEDISH LAPLAND · 20 × 30 KM</small>
+    </header>
+    <aside>
+      <button id="weather">Weather</button>
+      <div id="status"></div>
+      <details>
+        <summary>Map settings</summary>
+        <label
+          >Season
+          <select id="season">
+            <option>Spring</option>
+            <option selected>Summer</option>
+            <option>Autumn</option>
+            <option>Winter</option>
+          </select></label
+        >
+        <label><input id="trail" type="checkbox" checked />Kungsleden</label>
+        <label
+          ><input id="paths" type="checkbox" checked />Paths and roads</label
+        >
+        <label
+          >Water
+          <select id="waves">
+            <option>Weather</option>
+            <option>Still</option>
+            <option>Breeze</option>
+            <option>Windy</option>
+          </select></label
+        >
+        <label><input id="engine" type="checkbox" checked />Cozy Water</label>
+        <div id="waterStatus"></div>
+      </details>
+    </aside>
+    <div id="markers"></div>
+    <section>
+      <button id="lake" title="Alesjaure lake" aria-label="Alesjaure lake">
+        ≋</button
+      ><button id="plus" aria-label="Zoom in">+</button
+      ><button id="minus" aria-label="Zoom out">−</button>
+    </section>
+    <nav>
+      <button id="fit" class="on">Overview</button
+      ><button id="stop0">Alesjaure</button><button id="stop1">Tjäktja</button
+      ><button id="stop2">Sälka</button>
+    </nav>
+    <footer>
+      <span id="coverage" role="status">Loading terrain…</span>
+      <button id="retry" hidden>Retry</button>
+      <div>
+        <a
+          href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md"
+          >Mapzen</a
+        >
+        ·
+        <a href="https://www.openstreetmap.org/copyright"
+          >© OpenStreetMap contributors</a
+        >
+        · <a href="https://polyhaven.com/">Poly Haven</a>
+      </div>
+    </footer>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
